@@ -3,4 +3,4 @@ Project Justitia builds a global community and a code library of the smart contr
 Smart contracts will be important basic protocols with legal attributes in the digital society in the future and will become important foundations for the digital society in the future. We believe that smart contracts will be an important technological factor in the process of the blockchain revolution. However, smart contracts that are executed automatically as treaties and rules face many unprecedented challenges. Issues of letting smart contracts carry legal rules, store certificates, and automatically judge program execution will become a great challenge in the process of universal application of smart contracts.
 
 # Test instructions
-In order to enhance security and tps, we introduce dpos and bft to our project.  
+Justitia is constructed on high performance and flexibility which encapsulates changes in a variety of ways and new technology, which enabling pluggable modular design pattern.
