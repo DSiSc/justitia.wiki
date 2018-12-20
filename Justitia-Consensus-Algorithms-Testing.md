@@ -17,4 +17,12 @@ $ go run main.go
 ```
 then you can send transactions and observe running statues by our browser.
 ## Abnormal Scenario Testing
-In this scenario, we assume you system is running healthly. 
+In this scenario, we assume you system is running healthly and test from node service failures and recovery operations.
+### stop one node service 
+You can choose to shut down any node's justitia service through `ctrl + c` or kill the process by its pid.
+#### stop slave node
+If you choose to shut down the node which is not master, it will not affect our system.
+#### stop master node
+First, you can find master's id by our browser, shut down master's justitia service, then you can find block height ceases to grow immediately. we design our system stop producing block when master crashed in 30s, while after that system will recover whenever master recover or still crashed.
+### stop multiple nodes
+Under BFT models it is possible to reach unambiguous finality under all network conditions so long as more than 2/3 of participants are honest, so if you guarantee that the number of remaining nodes is not less than 2/3，it will not affect our system. while if nodes which choose to shut down contains current master, it will going like above.
