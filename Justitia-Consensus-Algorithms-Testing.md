@@ -28,4 +28,5 @@ First, you can find master's id by our browser, shut down master's justitia serv
 Under BFT models it is possible to reach unambiguous finality under all network conditions so long as more than 2/3 of participants are honest, so if you guarantee that the number of remaining nodes is not less than 2/3，it will not affect our system. while if nodes which choose to shut down contains current master, it will going like above.
 ### recover node service
 If you choose to recover node service which has shut down log time ago, firstly block height will be synchronized. it will participate in consensus once ending the synchronization.
+
 In special case, if you stop master service and recover it in 30s, it will continue to be the master, and then producing block, without affecting running of the system.
