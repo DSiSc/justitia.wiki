@@ -13,7 +13,7 @@ In this scenario, you need just starting system and sending transactions by our 
 For example, you have four nodes which is A, B, C and D, so you can run justitia with the following command at the same time or with random order:
 
 ```
-go run main.go
+$ go run main.go
 ```
 then you can send transactions and observe running statues by our browser.
 ## Abnormal Scenario Testing
